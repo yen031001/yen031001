@@ -13,5 +13,3 @@
           <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=PyTorch&logoColor=white">
           </div>
     </div>
-<h2 style="border-bottom: 1px solid #d8dee4; color: #282d33; margin-bottom: 10px;">🌻: Algorithm</h2>
-    [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=sy1001)](https://solved.ac/sy1001/)
